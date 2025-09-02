@@ -50,6 +50,7 @@ It's also intended to be used with (ie. I've tested it with) HITMAN III/WoA (Ste
      localhost:6969
      ```
      This should only be needed ONCE, it should save and auto-inject from here on with each launch.
+     Yes, you can write right in the select box!
 
 7. **Enjoy the Game!**:
    - Switch back to the game window and start playing. 🎮
